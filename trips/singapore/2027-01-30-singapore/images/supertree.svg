@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img">
+  <rect width="1200" height="750" fill="#1b3a4b"/>
+
+  <rect width="1200" height="750" fill="#1b3a4b"/>
+  <circle cx="240" cy="120" r="4" fill="#f6e2b3"/>
+  <circle cx="420" cy="80" r="3" fill="#ffffff"/>
+  <circle cx="860" cy="140" r="4" fill="#f6e2b3"/>
+  <circle cx="980" cy="70" r="3" fill="#ffffff"/>
+  <rect x="560" y="360" width="36" height="280" fill="#2f8f6b"/>
+  <ellipse cx="578" cy="300" rx="170" ry="70" fill="#3aaa7c"/>
+  <ellipse cx="578" cy="250" rx="120" ry="48" fill="#7dcea0"/>
+  <rect x="300" y="390" width="28" height="250" fill="#277a5c"/>
+  <ellipse cx="314" cy="340" rx="110" ry="46" fill="#2f8f6b"/>
+  <rect x="860" y="400" width="26" height="240" fill="#277a5c"/>
+  <ellipse cx="873" cy="350" rx="100" ry="42" fill="#2f8f6b"/>
+  <circle cx="470" cy="250" r="6" fill="#f6e2b3"/>
+  <circle cx="620" cy="220" r="6" fill="#fff4cc"/>
+  <circle cx="700" cy="280" r="5" fill="#f6e2b3"/>
+
+</svg>

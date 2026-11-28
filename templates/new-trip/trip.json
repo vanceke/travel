@@ -1,0 +1,132 @@
+{
+  "_readme": "複製整個 new-trip 資料夾到 trips/國家英文/出發日-地名/，例如 trips/japan/2028-03-10-tokyo/。改掉下面所有「請修改」，再把 trip.json 的路徑加進 data/manifest.json。country 請寫國家（日本），不要寫地區（東北亞）。圖片放在 images/，路徑不要用斜線開頭。",
+  "id": "請修改-例如-tokyo-2028",
+  "title": "請修改行程標題",
+  "country": "請修改國家",
+  "countrySlug": "請修改英文代稱",
+  "startDate": "2028-01-01",
+  "endDate": "2028-01-01",
+  "dateRange": "請修改，例如 2028/3/10（五）– 2028/3/14（二）",
+  "dayCount": 1,
+  "nightCount": 0,
+  "group": "請修改",
+  "estimatedCost": "待補",
+  "featured": false,
+  "summary": "請修改。這段會出現在首頁卡片上，兩到三句就好。",
+  "intro": [
+    "請修改。這是行程總覽的引言。"
+  ],
+  "cover": {
+    "src": "images/cover.svg",
+    "alt": "封面示意圖",
+    "caption": "封面（示意圖，換成你的照片）",
+    "placeholder": true
+  },
+  "itinerary": [
+    {
+      "label": "Day 1",
+      "date": "2028-01-01",
+      "dateLabel": "請修改日期",
+      "title": "請修改這一天的標題",
+      "placeholder": false,
+      "slots": [
+        {
+          "time": "09:00–10:00",
+          "title": "請修改這個時段",
+          "paragraphs": [
+            "請修改。這裡寫這段在做什麼。"
+          ],
+          "transport": [
+            "沒有交通就把這個陣列改成 []。"
+          ],
+          "tips": [],
+          "images": [
+            {
+              "src": "images/cover.svg",
+              "alt": "示意圖",
+              "caption": "有照片再換成 images/你的檔名.jpg，並把 placeholder 改成 false",
+              "placeholder": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "請修改飯店名稱",
+      "location": "請修改",
+      "nights": "請修改住哪幾晚",
+      "price": "待補",
+      "pros": [],
+      "cons": [],
+      "booking": ""
+    }
+  ],
+  "transport": {
+    "roundTrip": [
+      {
+        "title": "去程",
+        "paragraphs": ["待補"]
+      },
+      {
+        "title": "回程",
+        "paragraphs": ["待補"]
+      }
+    ],
+    "local": [
+      {
+        "title": "當地交通",
+        "paragraphs": ["待補"]
+      }
+    ]
+  },
+  "food": [
+    {
+      "name": "請修改店名",
+      "when": "Day 1 午餐",
+      "dishes": "待補",
+      "price": "待補",
+      "location": "待補",
+      "notes": "",
+      "optional": false
+    }
+  ],
+  "sights": [
+    {
+      "name": "請修改景點",
+      "when": "Day 1",
+      "text": "待補",
+      "optional": false
+    }
+  ],
+  "costs": {
+    "note": "總額待補。只寫你確定的單價。",
+    "total": "待補",
+    "items": [
+      {
+        "item": "請修改",
+        "amount": "待補",
+        "note": ""
+      }
+    ]
+  },
+  "reflection": {
+    "placeholder": true,
+    "paragraphs": []
+  },
+  "album": [
+    {
+      "src": "images/cover.svg",
+      "alt": "封面示意圖",
+      "caption": "相簿的第一張（示意圖）",
+      "placeholder": true
+    }
+  ],
+  "misc": {
+    "notes": [],
+    "packing": [],
+    "packingNote": "打包清單待補。",
+    "sim": "待補"
+  }
+}

@@ -1,0 +1,930 @@
+{
+  "_readme": "這是一篇行程。複製 templates/new-trip 來新增時，改掉 id、國家、日期和內文，再把路徑加進 data/manifest.json。圖片放在這個資料夾的 images/。",
+  "id": "singapore-2027",
+  "title": "新加坡 5 天 4 夜",
+  "country": "新加坡",
+  "countrySlug": "singapore",
+  "startDate": "2027-01-30",
+  "endDate": "2027-02-03",
+  "dateRange": "2027/1/30（六）– 2027/2/3（三）",
+  "dayCount": 5,
+  "nightCount": 4,
+  "group": "約 8 人，含長輩與 2 位孩童／青少年",
+  "estimatedCost": "待補",
+  "featured": true,
+  "summary": "2027/1/30（六）至 2/3（三），四晚住 Hotel Mi Bencoolen。約 8 人同行，含長輩與孩童。從麥士威、魚尾獅、牛車水、金沙，走到小印度、烏節，再去聖淘沙。",
+  "intro": [
+    "2027/1/30（六）到 2/3（三），新加坡 5 天 4 夜。四晚都住 Hotel Mi Bencoolen。",
+    "一行約 8 人，有長輩，也有 2 位孩童／青少年。能搭電梯、走平路或斜坡的地方，就不走階梯；進捷運時長輩走寬閘門。"
+  ],
+  "cover": {
+    "src": "images/cover.svg",
+    "alt": "濱海灣示意圖，三座高樓與水面",
+    "caption": "濱海灣（示意圖，之後換成實拍）",
+    "placeholder": true
+  },
+  "itinerary": [
+    {
+      "label": "Day 1",
+      "date": "2027-01-30",
+      "dateLabel": "2027/1/30（六）",
+      "title": "抵達、麥士威、佛牙寺、魚尾獅、松發肉骨茶",
+      "slots": [
+        {
+          "time": "12:05–13:30",
+          "title": "抵達新加坡與出關",
+          "paragraphs": [
+            "12:05 降落樟宜機場 T3。",
+            "航廈內全程平坦，有地毯與導盲磚。跟著 Arrival 指標，搭無障礙電梯到入境大廳查驗、領行李。"
+          ],
+          "transport": [
+            "出關後找「Train to City / MRT」，搭大廳中央的無障礙電梯到 B2 樟宜機場站（CG2）。"
+          ],
+          "images": [
+            {
+              "src": "images/airport.svg",
+              "alt": "樟宜機場航廈示意圖",
+              "caption": "樟宜機場 T3（示意圖）",
+              "placeholder": true
+            }
+          ]
+        },
+        {
+          "time": "13:30–14:20",
+          "title": "機場前往飯店 Hotel Mi Bencoolen",
+          "paragraphs": [
+            "到飯店後可以 check-in，或先寄放行李。"
+          ],
+          "transport": [
+            "東西線（綠線）坐 1 站到博覽 Expo（CG1）。",
+            "站內搭電梯，換濱海市區線（藍線）往武吉班讓，坐 14 站到明古連 Bencoolen（DT21）。",
+            "走出口 B，直達地面電梯，不用過馬路，步行約 1 分鐘到飯店。"
+          ]
+        },
+        {
+          "time": "14:45–15:15",
+          "title": "飯店前往麥士威站",
+          "paragraphs": [
+            "這段是去麥士威熟食中心，吃天天海南雞飯。週六中午人比較多，所以這餐放在下午。"
+          ],
+          "transport": [
+            "出飯店右轉，步行約 2 分鐘，從百勝站（勿拉士芭沙）出口 A 搭電梯進站。",
+            "目的地是麥士威 Maxwell（TE18）。出口 2 搭電梯到地面，右轉約 30 公尺就是麥士威熟食中心。"
+          ],
+          "tips": [
+            "原筆記寫：不要坐黃線，走站內地下冷氣連通道到多美歌，再搭湯申－東海岸線（棕線）往濱海灣花園、3 站。多美歌沒有棕線月台，這段怎麼換乘請再核對後改寫。出站後右轉約 30 公尺仍依筆記。"
+          ]
+        },
+        {
+          "time": "15:15–16:15",
+          "title": "麥士威熟食中心",
+          "paragraphs": [
+            "海南雞飯和下午茶：天天海南雞飯、老辦豆花，以及麥士威果汁吧（MAXWELL）的甘蔗汁。",
+            "熟食中心正對面、隔著 Maxwell Road，就是下一站佛牙寺。"
+          ],
+          "images": [
+            {
+              "src": "images/hawker.svg",
+              "alt": "熟食中心餐桌示意圖",
+              "caption": "麥士威熟食中心（示意圖）",
+              "placeholder": true
+            }
+          ]
+        },
+        {
+          "time": "16:15–17:00",
+          "title": "新加坡佛牙寺龍華院",
+          "paragraphs": [
+            "就在麥士威熟食中心正對面。"
+          ],
+          "transport": [
+            "走有斜坡的斑馬線過 Maxwell Road。",
+            "正門和側門都有無障礙坡道。寺內有電梯，可以上樓，也有冷氣。"
+          ],
+          "tips": [
+            "旁邊碩莪街 Sago Street、寶塔街 Pagoda Street 是平坦的徒步區。"
+          ],
+          "images": [
+            {
+              "src": "images/temple.svg",
+              "alt": "佛寺屋頂示意圖",
+              "caption": "新加坡佛牙寺龍華院（示意圖）",
+              "placeholder": true
+            }
+          ]
+        },
+        {
+          "time": "17:00–17:15",
+          "title": "佛牙寺前往魚尾獅公園",
+          "transport": [
+            "牛車水站（DT19）出口 E 或 F 搭電梯進站，藍線往武吉班讓，坐 2 站到市中心 Downtown（DT17）。",
+            "出口 C 搭電梯到地面，左轉，沿濱海林蔭道 Marina Boulevard 的水岸木棧道步行約 10 分鐘。",
+            "穿過富麗敦路下方的無障礙地下道，就到魚尾獅公園。"
+          ],
+          "tips": [
+            "原筆記寫「往博覽」。DT19 到 DT17 是往武吉班讓，這裡已改成和站碼一致。"
+          ]
+        },
+        {
+          "time": "17:15–19:00",
+          "title": "魚尾獅公園",
+          "paragraphs": [
+            "魔幻黃昏。可以合照、看海景。",
+            "也可以沿大禧橋走到濱海藝術中心（大榴槤）。裡面有冷氣和無障礙洗手間，適合看黃昏。"
+          ],
+          "tips": [
+            "細節筆記寫，金沙戶外燈光秀 Spectra 週六免費場次是 20:00、21:00、22:00，每場約 15 分鐘，魚尾獅觀景平台可以遠眺雷射。這一天 19:00 要離開去吃晚餐，主行程沒有把燈光秀排在今天。排進行程的是 Day 3 的 21:00。"
+          ],
+          "images": [
+            {
+              "src": "images/merlion.svg",
+              "alt": "魚尾獅與海面示意圖",
+              "caption": "魚尾獅公園（示意圖）",
+              "placeholder": true
+            }
+          ]
+        },
+        {
+          "time": "19:00–19:30",
+          "title": "魚尾獅公園前往松發肉骨茶（克拉碼頭店）",
+          "paragraphs": [
+            "晚餐是克拉碼頭總店。松發肉骨茶無法預訂，只能現場排隊。"
+          ],
+          "transport": [
+            "市中心站 DT17 搭藍線往博覽，坐 3 站到福康寧 Fort Canning（DT20），出口 A 搭電梯到地面，再沿河畔步行約 5–6 分鐘。",
+            "也可以沿河步行約 15 分鐘，經過駁船碼頭 Boat Quay，到新橋路 New Bridge Road 與克羅士街交界。",
+            "地址：11 New Bridge Rd。"
+          ],
+          "tips": [
+            "原筆記的方向寫「往武吉班讓」。DT17 到 DT20 是往博覽、3 站，這裡已改成和站碼一致。",
+            "若排隊太久，對面 The Central 購物中心 1 樓也有松發分店，店內有冷氣。那是備案，不是這餐要去的總店。"
+          ]
+        },
+        {
+          "time": "19:30–21:00",
+          "title": "晚餐：松發肉骨茶（克拉碼頭總店）",
+          "paragraphs": [
+            "克拉碼頭總店，11 New Bridge Rd。"
+          ]
+        },
+        {
+          "time": "21:00",
+          "title": "回飯店",
+          "transport": [
+            "福康寧站 DT20 搭藍線往博覽，坐 1 站到明古連 DT21。",
+            "出口 B 搭電梯，步行約 1 分鐘回到 Hotel Mi Bencoolen。"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Day 2",
+      "date": "2027-01-31",
+      "dateLabel": "2027/1/31（日）",
+      "title": "亞坤、牛車水、金沙、雙螺旋橋、擎天樹",
+      "slots": [
+        {
+          "time": "08:30–09:20",
+          "title": "早餐：亞坤（Fortune Centre 店）",
+          "paragraphs": [
+            "平價咖椰吐司套餐，約 SGD 6–7／人。"
+          ]
+        },
+        {
+          "time": "09:30–11:45",
+          "title": "牛車水半日遊",
+          "paragraphs": [
+            "牛車水 Chinatown 半日遊。",
+            "碩莪街 Sago Street、寶塔街 Pagoda Street 是平坦的徒步區，可以順路走走。"
+          ]
+        },
+        {
+          "time": "11:45–13:00",
+          "title": "午餐：芳林熟食中心或麥士威熟食中心",
+          "paragraphs": [
+            "二擇一：芳林熟食中心（行程裡標成平價米其林），或再到麥士威熟食中心。"
+          ]
+        },
+        {
+          "time": "13:30–14:00",
+          "title": "搭藍線前往金沙商場（海灣舫站）",
+          "transport": [
+            "明古連 DT21 搭藍線往武吉班讓，坐 5 站到海灣舫 Bayfront（DT16）。",
+            "C 出口（The Shoppes）直通金沙商場 B2。"
+          ],
+          "tips": [
+            "原筆記寫「往 Expo、4 站、約 10 分鐘」。DT21 到 DT16 是往武吉班讓、5 站，這裡已改成和站碼一致。"
+          ]
+        },
+        {
+          "time": "14:00–16:00",
+          "title": "金沙商場",
+          "paragraphs": [
+            "室內避暑、看室內瀑布、吃天堂鳥冰淇淋。",
+            "13:00–15:00 比較熱，這段留在室內。室內瀑布是雨之眼 Rain Oculus，可以坐舢舨船 Sampan Rides 繞室內運河。",
+            "下午茶可以看 TWG Tea Salon 或 Bacha Coffee。",
+            "B2 忠食館 Rasapura Masters 有炒粿條、福建蝦麵、海南雞飯、印度煎餅，座位多，約 8 人可以分頭點。這是商場裡的選擇，午餐已經排在 11:45。"
+          ]
+        },
+        {
+          "time": "16:00–17:15",
+          "title": "漫步雙螺旋橋",
+          "paragraphs": [
+            "橋的形狀像 DNA。觀景平台可以拍金沙全景和全家福。",
+            "改排在下午，避開早上的熱。",
+            "全線平坦、沒有階梯，有無障礙斜坡，推車可以走。"
+          ],
+          "transport": [
+            "從金沙商場搭玻璃電梯到 1 樓，往北側（雨之眼、科學藝術博物館方向）出去就是橋頭。"
+          ],
+          "images": [
+            {
+              "src": "images/helix.svg",
+              "alt": "雙螺旋橋示意圖",
+              "caption": "雙螺旋橋（示意圖）",
+              "placeholder": true
+            }
+          ]
+        },
+        {
+          "time": "17:30–19:30",
+          "title": "晚餐：Makansutra Gluttons Bay",
+          "paragraphs": [
+            "濱海藝術中心的露天小販中心 Makansutra Gluttons Bay。",
+            "沙嗲灣 Satay by the Bay 已於 2026/10 暫停營業，所以這餐不排沙嗲灣。"
+          ]
+        },
+        {
+          "time": "19:45–20:15",
+          "title": "擎天樹叢燈光秀",
+          "paragraphs": [
+            "Supertree Grove。Garden Rhapsody 20:00 開始，可以帶野餐墊躺著看。"
+          ],
+          "tips": [
+            "濱海灣花園的雙冷室（花穹、雲霧林）不在主行程裡。若要加，海灣舫站 B 出口有地下連通道到花園入口。Garden Cruiser 接駁車每人 SGD 3，當日無限搭。雲霧林有 35 公尺的室內瀑布，電梯可到頂端，再走天空步道下來。館內約 20 度，可帶薄外套和溫水。"
+          ],
+          "images": [
+            {
+              "src": "images/supertree.svg",
+              "alt": "擎天樹示意圖",
+              "caption": "擎天樹叢（示意圖）",
+              "placeholder": true
+            }
+          ]
+        },
+        {
+          "time": "20:15",
+          "title": "回飯店",
+          "transport": [
+            "海灣舫站走 B 出口，藍線往博覽，坐 5 站回明古連 DT21，A 或 B 出口，步行約 1 分鐘。"
+          ],
+          "tips": [
+            "原筆記寫「往 Bukit Panjang、4 站」。DT16 回 DT21 是往博覽、5 站，這裡已改成和站碼一致。"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Day 3",
+      "date": "2027-02-01",
+      "dateLabel": "2027/2/1（一）",
+      "title": "小印度、烏節路、老巴剎、金沙燈光秀",
+      "slots": [
+        {
+          "time": "08:40–09:35",
+          "title": "早餐：Toast Box 吐司工坊",
+          "paragraphs": [
+            "明古連店，在飯店斜對面。",
+            "咖椰吐司、鴛鴦奶茶、半熟蛋。"
+          ]
+        },
+        {
+          "time": "09:35–11:45",
+          "title": "小印度半日遊",
+          "paragraphs": [
+            "小印度拱廊、陳東齡故居彩虹屋、維拉馬卡里雅曼興都廟。"
+          ],
+          "transport": [
+            "明古連 Bencoolen（DT21）搭藍線往 Bukit Panjang，在小印度 Little India（DT12）下車。"
+          ],
+          "tips": [
+            "原筆記寫 1 站、約 2 分鐘。DT21 和 DT12 不是相鄰站，請不要照 2 分鐘抓時間。"
+          ]
+        },
+        {
+          "time": "11:45–13:00",
+          "title": "午餐：竹腳中心",
+          "paragraphs": [
+            "黃薑飯、印度煎餅，約 SGD 6–10／人。"
+          ]
+        },
+        {
+          "time": "13:15–15:15",
+          "title": "ION Orchard 與烏節路",
+          "paragraphs": [
+            "平價快時尚。ION Orchard 有 Zara、H&M、Charles & Keith（小 CK）。",
+            "烏節中央城 Orchard Central 有全新加坡最大的 Uniqlo 旗艦店，共 3 層樓，也有 GU。"
+          ],
+          "transport": [
+            "小印度站搭紫線 NEL 往 HarbourFront，坐 1 站到多美歌 Dhoby Ghaut。",
+            "轉紅線 NSL 往 Jurong East，坐 2 站到烏節 Orchard（NS22）。",
+            "出站直通 ION Orchard B2。"
+          ],
+          "tips": [
+            "單筆滿 SGD 100，出示護照辦理 eTRS 電子退稅。樟宜機場的自助退稅機大約可退 5–7% 消費稅。",
+            "筆記寫：小 CK 在新加坡比較便宜。"
+          ]
+        },
+        {
+          "time": "15:15–16:30",
+          "title": "伴手禮採購",
+          "paragraphs": [
+            "地點是獅城大廈 Plaza Singapura 一樓 FairPrice Finest。一樓 FairPrice Finest，或 B1 的 Cold Storage 都可以。",
+            "筆記裡列的伴手禮：叻沙拉麵、IRVINS 鹹蛋黃魚皮、亞坤咖椰醬。"
+          ],
+          "transport": [
+            "從烏節中央城走地下連通道，步行約 5 分鐘到 Plaza Singapura。",
+            "買完可以從 Plaza Singapura 平地步行約 8–10 分鐘回飯店。"
+          ]
+        },
+        {
+          "time": "16:30–17:45",
+          "title": "回飯店休息",
+          "paragraphs": [
+            "放行李、整理買回來的東西。"
+          ]
+        },
+        {
+          "time": "18:00–20:00",
+          "title": "晚餐：老巴剎 Lau Pa Sat",
+          "paragraphs": [
+            "老巴剎美食廣場沙嗲街。沙嗲套餐約 SGD 28 起。"
+          ],
+          "transport": [
+            "明古連 DT21 搭藍線往武吉班讓，坐 3 站到直落亞逸 Telok Ayer（DT18），A 出口步行約 5 分鐘。"
+          ],
+          "tips": [
+            "原筆記寫「往 Expo、4 站、約 7 分鐘」。DT21 到 DT18 是往武吉班讓、3 站，這裡已改成和站碼一致。"
+          ]
+        },
+        {
+          "time": "20:30–21:15",
+          "title": "濱海灣夜景與金沙燈光秀",
+          "paragraphs": [
+            "先看濱海灣夜景。21:00 是金沙免費戶外燈光秀 Spectra。"
+          ],
+          "transport": [
+            "從老巴剎步行約 10 分鐘到濱海灣散步道。"
+          ]
+        },
+        {
+          "time": "21:15",
+          "title": "回飯店",
+          "transport": [
+            "步行約 8 分鐘回直落亞逸 Telok Ayer（DT18），藍線往博覽，坐 3 站回明古連 Bencoolen。"
+          ],
+          "tips": [
+            "原筆記寫「往 Bukit Panjang、4 站」。DT18 回 DT21 是往博覽、3 站，這裡已改成和站碼一致。"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Day 4",
+      "date": "2027-02-02",
+      "dateLabel": "2027/2/2（二）",
+      "title": "聖淘沙與怡豐城",
+      "slots": [
+        {
+          "time": "08:30–09:15",
+          "title": "早餐：May's Kafe",
+          "paragraphs": [
+            "飯店隔壁，步行約 2 分鐘。",
+            "薄脆咖椰吐司、半熟蛋。"
+          ]
+        },
+        {
+          "time": "09:30–09:45",
+          "title": "搭聖淘沙快捷輕軌進島",
+          "paragraphs": [
+            "進閘用感應式信用卡或 Apple Pay，自動扣 SGD 4 入島費。坐 1 站到 Resorts World 站。"
+          ],
+          "transport": [
+            "進輕軌之前：飯店步行約 3 分鐘到多美歌 Dhoby Ghaut，紫線 NEL 往 HarbourFront，坐 4 站、約 8 分鐘到終點。",
+            "跟著指標到怡豐城 VivoCity 3 樓（L3）的輕軌站。"
+          ],
+          "tips": [
+            "飯店到怡豐城、再搭輕軌到名勝世界，這段幾乎都在室內冷氣裡。13:00 以前差不多不用曬太陽。"
+          ]
+        },
+        {
+          "time": "09:45–11:30",
+          "title": "名勝世界核心區",
+          "paragraphs": [
+            "名勝世界核心區，接著 S.E.A. 海洋館的巨型外牆，再到聖淘沙大噴泉。",
+            "外牆拍照不用買海洋館門票。附近看得到環球影城的大地球。這段沒有安排進園。"
+          ],
+          "images": [
+            {
+              "src": "images/sentosa.svg",
+              "alt": "山丘與纜車示意圖",
+              "caption": "聖淘沙（示意圖）",
+              "placeholder": true
+            }
+          ]
+        },
+        {
+          "time": "11:30–13:00",
+          "title": "午餐：大馬美食街",
+          "paragraphs": [
+            "Malaysian Food Street，在名勝世界 1 樓，是復古南洋老街的樣子，冷氣強。",
+            "檳城炒粿條、禤記瓦煲雞飯、巴生肉骨茶。每道約 SGD 8–12。"
+          ]
+        },
+        {
+          "time": "13:00–13:20",
+          "title": "免費輕軌前往 Beach 站",
+          "paragraphs": [
+            "島內這段輕軌不用再付入島費。"
+          ]
+        },
+        {
+          "time": "13:30–14:15",
+          "title": "高空吊椅 Skyride",
+          "paragraphs": [
+            "登頂英比奧山。Beach 站步行約 2 分鐘到 Skyline Luge 起點，先坐 Skyride 上山。"
+          ],
+          "tips": [
+            "斜坡滑車建議提早在 Klook 或 KKday 買 3 次或 4 次券，現場比較貴。"
+          ]
+        },
+        {
+          "time": "14:15–15:00",
+          "title": "SkyHelix Sentosa 天空海拉之翼",
+          "paragraphs": [
+            "付費行程，高空品茶。費用待補。"
+          ]
+        },
+        {
+          "time": "15:00–15:40",
+          "title": "Skyline Luge 斜坡滑車",
+          "paragraphs": [
+            "先坐 Skyride 上山，這段坐 Luge 滑下來。"
+          ]
+        },
+        {
+          "time": "15:45–17:30",
+          "title": "巴拉灣海灘與亞洲大陸最南點",
+          "paragraphs": [
+            "從 Beach 站轉免費海灘接駁車 Beach Shuttle 到巴拉灣海灘。",
+            "走巨型木製吊橋到亞洲大陸最南點。那裡有兩座免費的木造觀景台。"
+          ],
+          "images": [
+            {
+              "src": "images/beach.svg",
+              "alt": "海灘與木橋示意圖",
+              "caption": "巴拉灣海灘（示意圖）",
+              "placeholder": true
+            }
+          ]
+        },
+        {
+          "time": "17:30–17:50",
+          "title": "免費輕軌出島，前往怡豐城",
+          "paragraphs": [
+            "免費輕軌離開聖淘沙，到怡豐城 VivoCity。"
+          ]
+        },
+        {
+          "time": "18:00–19:00",
+          "title": "晚餐：大食代 Food Republic",
+          "paragraphs": [
+            "在怡豐城 3 樓。"
+          ]
+        },
+        {
+          "time": "19:00–21:00",
+          "title": "逛街",
+          "paragraphs": [
+            "大創，以及唐吉訶德 Don Don Donki。"
+          ]
+        },
+        {
+          "time": "21:15",
+          "title": "回飯店",
+          "transport": [
+            "港灣 HarbourFront 搭紫線 NEL，坐 4 站到多美歌 Dhoby Ghaut，再散步回飯店。"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Day 5",
+      "date": "2027-02-03",
+      "dateLabel": "2027/2/3（三）",
+      "title": "返程日，行程待補",
+      "placeholder": true,
+      "slots": [
+        {
+          "time": "",
+          "title": "返程日，行程待補",
+          "paragraphs": [
+            "這一天是返程，具體行程還沒有寫。之後補上退房、去機場和航班即可。"
+          ],
+          "images": [
+            {
+              "src": "images/return.svg",
+              "alt": "返程日待補的示意圖",
+              "caption": "返程日，行程待補",
+              "placeholder": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Hotel Mi Bencoolen",
+      "location": "明古連 Bencoolen，濱海市區線 DT21 出口 B",
+      "nights": "1/30、1/31、2/1、2/2，四晚都住這裡。2/3 返程。",
+      "price": "待補",
+      "pros": [
+        "出口 B 有地面電梯，步行約 1 分鐘，不用過馬路",
+        "斜對面是 Toast Box 明古連店",
+        "May's Kafe 在隔壁，步行約 2 分鐘",
+        "步行約 3 分鐘可到多美歌站"
+      ],
+      "cons": [],
+      "booking": ""
+    }
+  ],
+  "transport": {
+    "roundTrip": [
+      {
+        "title": "去程：樟宜 T3 → Hotel Mi Bencoolen",
+        "paragraphs": [
+          "12:05 降落樟宜 T3。航廈內平坦，有地毯與導盲磚。跟著 Arrival，搭無障礙電梯到入境大廳查驗、領行李。",
+          "出關後找 Train to City / MRT，搭大廳中央的無障礙電梯到 B2 樟宜機場站（CG2）。",
+          "東西線（綠線）坐 1 站到博覽 Expo（CG1）。站內換藍線（濱海市區線）往武吉班讓，坐 14 站到明古連 Bencoolen（DT21）。",
+          "出口 B 直達地面電梯，不用過馬路，步行約 1 分鐘到飯店。可以 check-in 或寄放行李。"
+        ]
+      },
+      {
+        "title": "回程",
+        "paragraphs": [
+          "待補。2/3 是返程日，航班和去機場的方式還沒有寫。"
+        ]
+      }
+    ],
+    "local": [
+      {
+        "title": "捷運怎麼進站",
+        "paragraphs": [
+          "大人與長輩用感應式信用卡（Visa、Mastercard）或 Apple Pay，一人一卡進閘。長輩走寬閘門。",
+          "未滿 7 歲且身高未滿 120cm，筆記寫可免費，並憑護照到捷運服務櫃檯申辦兒童卡 Child Concession Card。"
+        ]
+      },
+      {
+        "title": "聖淘沙進出島",
+        "paragraphs": [
+          "飯店步行約 3 分鐘到多美歌，紫線 NEL 往 HarbourFront，坐 4 站、約 8 分鐘到終點，再依指標到怡豐城 VivoCity 3 樓輕軌站。",
+          "聖淘沙快捷輕軌用感應式信用卡或 Apple Pay 進閘，自動扣 SGD 4 入島費，坐 1 站到 Resorts World。",
+          "這段從飯店到名勝世界幾乎都在室內，13:00 前差不多不用曬太陽。",
+          "回飯店：HarbourFront 搭紫線 4 站到多美歌，再散步回去。"
+        ]
+      },
+      {
+        "title": "島上的免費輕軌與海灘接駁車",
+        "paragraphs": [
+          "島內到 Beach 站，以及出島回怡豐城，筆記寫的是免費輕軌。",
+          "Beach 站轉免費海灘接駁車 Beach Shuttle，到巴拉灣海灘。"
+        ]
+      },
+      {
+        "title": "有幾段方向已照站碼改過",
+        "paragraphs": [
+          "每日行程裡，有幾段捷運的原筆記把往博覽和往武吉班讓寫反，或站數和站碼對不上。內文已改成和站碼一致，原寫法留在該段的提醒裡，方便再改。"
+        ]
+      },
+      {
+        "title": "Garden Cruiser（不在主行程）",
+        "paragraphs": [
+          "若加走濱海灣花園，海灣舫站 B 出口有地下連通道到花園入口。Garden Cruiser 每人 SGD 3，當日無限搭。"
+        ]
+      }
+    ]
+  },
+  "food": [
+    {
+      "name": "麥士威熟食中心",
+      "when": "Day 1 · 15:15–16:15",
+      "dishes": "天天海南雞飯、老辦豆花、麥士威果汁吧（MAXWELL）甘蔗汁",
+      "price": "待補",
+      "location": "麥士威熟食中心，Maxwell Road 旁"
+    },
+    {
+      "name": "松發肉骨茶（克拉碼頭總店）",
+      "when": "Day 1 晚餐 · 19:30–21:00",
+      "dishes": "待補",
+      "price": "待補",
+      "location": "11 New Bridge Rd",
+      "notes": "無法預訂，只能現場排隊。備案是對面 The Central 1 樓分店，店內有冷氣。"
+    },
+    {
+      "name": "亞坤 Ya Kun",
+      "when": "Day 2 早餐 · 08:30–09:20",
+      "dishes": "咖椰吐司套餐",
+      "price": "約 SGD 6–7／人",
+      "location": "Fortune Centre 店"
+    },
+    {
+      "name": "芳林熟食中心或麥士威熟食中心",
+      "when": "Day 2 午餐 · 11:45–13:00",
+      "dishes": "待補",
+      "price": "待補",
+      "location": "二擇一。芳林在行程裡標成平價米其林。"
+    },
+    {
+      "name": "Makansutra Gluttons Bay",
+      "when": "Day 2 晚餐 · 17:30–19:30",
+      "dishes": "待補",
+      "price": "待補",
+      "location": "濱海藝術中心露天小販中心",
+      "notes": "沙嗲灣 Satay by the Bay 於 2026/10 暫停營業，所以不排沙嗲灣。"
+    },
+    {
+      "name": "Toast Box 吐司工坊",
+      "when": "Day 3 早餐 · 08:40–09:35",
+      "dishes": "咖椰吐司、鴛鴦奶茶、半熟蛋",
+      "price": "待補",
+      "location": "明古連店，飯店斜對面"
+    },
+    {
+      "name": "竹腳中心",
+      "when": "Day 3 午餐 · 11:45–13:00",
+      "dishes": "黃薑飯、印度煎餅",
+      "price": "約 SGD 6–10／人",
+      "location": "小印度"
+    },
+    {
+      "name": "老巴剎 Lau Pa Sat",
+      "when": "Day 3 晚餐 · 18:00–20:00",
+      "dishes": "沙嗲套餐",
+      "price": "約 SGD 28 起",
+      "location": "老巴剎美食廣場沙嗲街"
+    },
+    {
+      "name": "May's Kafe",
+      "when": "Day 4 早餐 · 08:30–09:15",
+      "dishes": "薄脆咖椰吐司、半熟蛋",
+      "price": "待補",
+      "location": "飯店隔壁，步行約 2 分鐘"
+    },
+    {
+      "name": "大馬美食街 Malaysian Food Street",
+      "when": "Day 4 午餐 · 11:30–13:00",
+      "dishes": "檳城炒粿條、禤記瓦煲雞飯、巴生肉骨茶",
+      "price": "每道約 SGD 8–12",
+      "location": "名勝世界 1 樓，冷氣強"
+    },
+    {
+      "name": "大食代 Food Republic",
+      "when": "Day 4 晚餐 · 18:00–19:00",
+      "dishes": "待補",
+      "price": "待補",
+      "location": "怡豐城 VivoCity 3 樓"
+    },
+    {
+      "name": "天堂鳥冰淇淋",
+      "when": "Day 2 · 金沙商場 14:00–16:00",
+      "dishes": "天堂鳥冰淇淋",
+      "price": "待補",
+      "location": "金沙商場",
+      "optional": true
+    },
+    {
+      "name": "TWG Tea Salon 或 Bacha Coffee",
+      "when": "Day 2 下午，商場內避暑",
+      "dishes": "下午茶",
+      "price": "待補",
+      "location": "金沙商場",
+      "optional": true
+    },
+    {
+      "name": "忠食館 Rasapura Masters",
+      "when": "Day 2，不是已排定的午餐",
+      "dishes": "炒粿條、福建蝦麵、海南雞飯、印度煎餅",
+      "price": "待補",
+      "location": "金沙商場 B2",
+      "notes": "座位多，約 8 人可以分頭點。",
+      "optional": true
+    }
+  ],
+  "sights": [
+    {
+      "name": "麥士威熟食中心",
+      "when": "Day 1 · 15:15–16:15",
+      "text": "天天海南雞飯、老辦豆花、麥士威果汁吧的甘蔗汁。正對面隔著 Maxwell Road 就是佛牙寺。"
+    },
+    {
+      "name": "新加坡佛牙寺龍華院",
+      "when": "Day 1 · 16:15–17:00",
+      "text": "正門和側門有無障礙坡道，寺內有電梯，可以上樓吹冷氣。旁邊碩莪街、寶塔街是平坦徒步區。"
+    },
+    {
+      "name": "魚尾獅公園",
+      "when": "Day 1 · 17:15–19:00",
+      "text": "黃昏合照、看海景。可沿大禧橋走到濱海藝術中心，裡面有冷氣和無障礙洗手間。觀景平台可以遠眺金沙的雷射。"
+    },
+    {
+      "name": "牛車水",
+      "when": "Day 2 · 09:30–11:45",
+      "text": "半日遊。碩莪街、寶塔街是平坦的徒步區。"
+    },
+    {
+      "name": "金沙商場",
+      "when": "Day 2 · 14:00–16:00",
+      "text": "室內避暑。看雨之眼瀑布，可坐舢舨船繞室內運河，也安排了天堂鳥冰淇淋。"
+    },
+    {
+      "name": "雙螺旋橋",
+      "when": "Day 2 · 16:00–17:15",
+      "text": "形狀像 DNA。觀景平台可拍金沙全景和全家福。全線平坦、沒有階梯，有無障礙斜坡。改排在下午，避開早上的熱。"
+    },
+    {
+      "name": "擎天樹叢 Supertree Grove",
+      "when": "Day 2 · 19:45–20:15",
+      "text": "Garden Rhapsody 20:00 開始，可以帶野餐墊躺著看。"
+    },
+    {
+      "name": "小印度",
+      "when": "Day 3 · 09:35–11:45",
+      "text": "小印度拱廊、陳東齡故居彩虹屋、維拉馬卡里雅曼興都廟。午餐在竹腳中心。"
+    },
+    {
+      "name": "ION Orchard 與烏節中央城",
+      "when": "Day 3 · 13:15–15:15",
+      "text": "ION Orchard 有 Zara、H&M、Charles & Keith（小 CK）。烏節中央城有全新加坡最大的 Uniqlo 旗艦店（3 層樓）和 GU。出烏節站直通 ION Orchard B2。"
+    },
+    {
+      "name": "老巴剎 Lau Pa Sat",
+      "when": "Day 3 · 18:00–20:00",
+      "text": "美食廣場沙嗲街。沙嗲套餐約 SGD 28 起。"
+    },
+    {
+      "name": "濱海灣與 Spectra",
+      "when": "Day 3 · 20:30–21:15",
+      "text": "從老巴剎步行約 10 分鐘到濱海灣散步道。21:00 看金沙免費戶外燈光秀 Spectra。"
+    },
+    {
+      "name": "名勝世界、S.E.A. 外牆、聖淘沙大噴泉",
+      "when": "Day 4 · 09:45–11:30",
+      "text": "外牆拍照不用買海洋館門票。附近看得到環球影城的大地球。這段沒有安排進園。"
+    },
+    {
+      "name": "英比奧山",
+      "when": "Day 4 · 13:30–15:40",
+      "text": "先坐 Skyride 上山，接著 SkyHelix Sentosa 高空品茶（費用待補），再坐 Skyline Luge 滑下來。Beach 站步行約 2 分鐘到起點。滑車建議提早在 Klook 或 KKday 買 3 次或 4 次券。"
+    },
+    {
+      "name": "亞洲大陸最南點與巴拉灣海灘",
+      "when": "Day 4 · 15:45–17:30",
+      "text": "免費海灘接駁車 Beach Shuttle 到巴拉灣海灘。走巨型木製吊橋到亞洲大陸最南點，有兩座免費木造觀景台。"
+    },
+    {
+      "name": "怡豐城 VivoCity",
+      "when": "Day 4 · 18:00–21:00",
+      "text": "3 樓是大食代 Food Republic。逛街有大創和唐吉訶德 Don Don Donki。"
+    },
+    {
+      "name": "濱海灣花園雙冷室",
+      "when": "不在主行程",
+      "text": "花穹、雲霧林。雲霧林有 35 公尺室內瀑布，電梯可到頂端再走天空步道。館內約 20 度，可帶薄外套和溫水。海灣舫站 B 出口有地下連通道。Garden Cruiser 每人 SGD 3，當日無限搭。",
+      "optional": true
+    }
+  ],
+  "costs": {
+    "note": "總額待補。下表只列筆記裡出現過的單價，不含機票、飯店，也不含沒寫價錢的餐食。",
+    "total": "待補",
+    "items": [
+      {
+        "item": "亞坤咖椰吐司套餐",
+        "amount": "SGD 6–7／人",
+        "note": "Day 2 早餐"
+      },
+      {
+        "item": "聖淘沙入島",
+        "amount": "SGD 4",
+        "note": "聖淘沙快捷輕軌，感應式信用卡或 Apple Pay 進閘"
+      },
+      {
+        "item": "Garden Cruiser",
+        "amount": "SGD 3／人",
+        "note": "不在主行程。當日無限搭"
+      },
+      {
+        "item": "竹腳中心",
+        "amount": "SGD 6–10／人",
+        "note": "Day 3 午餐，黃薑飯、印度煎餅"
+      },
+      {
+        "item": "大馬美食街",
+        "amount": "SGD 8–12／道",
+        "note": "Day 4 午餐"
+      },
+      {
+        "item": "老巴剎沙嗲套餐",
+        "amount": "SGD 28 起",
+        "note": "Day 3 晚餐"
+      }
+    ]
+  },
+  "reflection": {
+    "placeholder": true,
+    "paragraphs": []
+  },
+  "album": [
+    {
+      "src": "images/cover.svg",
+      "alt": "濱海灣示意圖",
+      "caption": "濱海灣（示意圖，之後換成實拍）",
+      "placeholder": true
+    },
+    {
+      "src": "images/airport.svg",
+      "alt": "樟宜機場示意圖",
+      "caption": "樟宜機場 T3（示意圖）",
+      "placeholder": true
+    },
+    {
+      "src": "images/hawker.svg",
+      "alt": "熟食中心示意圖",
+      "caption": "麥士威熟食中心（示意圖）",
+      "placeholder": true
+    },
+    {
+      "src": "images/temple.svg",
+      "alt": "佛牙寺示意圖",
+      "caption": "新加坡佛牙寺龍華院（示意圖）",
+      "placeholder": true
+    },
+    {
+      "src": "images/merlion.svg",
+      "alt": "魚尾獅示意圖",
+      "caption": "魚尾獅公園（示意圖）",
+      "placeholder": true
+    },
+    {
+      "src": "images/helix.svg",
+      "alt": "雙螺旋橋示意圖",
+      "caption": "雙螺旋橋（示意圖）",
+      "placeholder": true
+    },
+    {
+      "src": "images/supertree.svg",
+      "alt": "擎天樹示意圖",
+      "caption": "擎天樹叢（示意圖）",
+      "placeholder": true
+    },
+    {
+      "src": "images/sentosa.svg",
+      "alt": "聖淘沙示意圖",
+      "caption": "聖淘沙（示意圖）",
+      "placeholder": true
+    },
+    {
+      "src": "images/beach.svg",
+      "alt": "海灘示意圖",
+      "caption": "巴拉灣海灘（示意圖）",
+      "placeholder": true
+    },
+    {
+      "src": "images/hotel.svg",
+      "alt": "飯店示意圖",
+      "caption": "Hotel Mi Bencoolen（示意圖）",
+      "placeholder": true
+    }
+  ],
+  "misc": {
+    "notes": [
+      "約 8 人，含長輩與 2 位孩童／青少年。路線以電梯、平路、斜坡為主。",
+      "未滿 7 歲且身高未滿 120cm，筆記寫可免費搭捷運，憑護照到捷運服務櫃檯申辦兒童卡 Child Concession Card。大人與長輩用感應式信用卡（Visa／Mastercard）或 Apple Pay，一人一卡進閘，長輩走寬閘門。",
+      "松發肉骨茶不能訂位，只能現場排隊。備案是對面 The Central 1 樓分店。",
+      "沙嗲灣 Satay by the Bay 於 2026/10 暫停營業。Day 2 晚餐是 Makansutra Gluttons Bay。",
+      "Spectra：細節筆記寫週六免費場次為 20:00、21:00、22:00，每場約 15 分鐘。這趟排進行程的是 Day 3（週一）21:00 的免費戶外場。",
+      "單筆消費滿 SGD 100，出示護照辦 eTRS，樟宜機場自助退稅約可退 5–7% 消費稅。",
+      "Skyline Luge 建議先在 Klook 或 KKday 買 3 次或 4 次券，現場比較貴。",
+      "聖淘沙早上從飯店到名勝世界幾乎全程室內，13:00 前較不曬太陽。",
+      "Day 5（2/3，週三）是返程日，行程還沒有寫。"
+    ],
+    "packing": [
+      "護照（申辦兒童卡、eTRS 退稅會用到）",
+      "感應式信用卡，或已設定 Apple Pay 的手機（捷運、聖淘沙入島）",
+      "野餐墊（擎天樹燈光秀可以躺著看）",
+      "薄外套和溫水（只有加走雲霧林才需要；館內約 20 度）"
+    ],
+    "packingNote": "其餘打包項目待補。",
+    "sim": "待補"
+  }
+}
